@@ -60,7 +60,7 @@ UnrealSharp is a free and open-source plugin for Unreal Engine 5 that allows gam
 * **Mac** - Yes
 * **iOS** - Planned
 * **Android** - Planned
-* **Linux** - Planned
+* **Linux** - Experimental (editor, x86-64)
 
 ## Discord <a href="#discord" id="discord"></a>
 
